@@ -1,13 +1,18 @@
 {
   "name": "ostiary",
-  "version": "1.0.0",
-  "description": "",
+  "version": "0.0.0",
+  "description": "Workspace launcher and experiance manager for Omarchy",
   "main": "index.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "type": "commonjs"
+  "scripts": { },
+  "keywords": ["Omarchy", "Hyperland", "workspace", "launcher", "workspace manager"],
+  "author": "Schrek✝Lucerna",
+  "license": "MIT",
+  "type": "module",
+  "prayer": [
+    "Lord Jesus Christ, font of grace, giver of life.",
+    "I pray for everyone who uses this tool:",
+    "bless their lives, their work and their homes,",
+    "and let this tool serve them well and work as it should.",
+    "San Carlo Acutis, patrono dei programmatori e della programmazione, prega per noi."
+  ]
 }
